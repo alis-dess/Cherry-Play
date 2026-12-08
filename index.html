@@ -1,3 +1,4 @@
+
 <!--================================================================================-->
 <!--=====================ALISON DESIREE RIVAS GUTIERREZ ============================-->
 <!--=========================== ENTREGABLE 4 Y 5 ===================================-->
@@ -5,36 +6,33 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <!-- Meta datos -->
+  <!-- Meta datos -->
   <meta charset="UTF-8">
   <meta name="description" content="Este desarrollo contiene un carrito de compras para Cherry Play, una tienda en línea dedicada a la venta de consolas, accesorios y productos gamer.">
   <meta name="author" content="Alison Rivas">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<!-- Titulo de la pagina, como aparece en el navegador -->
- <title>Cherry Play | Inicio</title>
+  <!-- Titulo de la pagina, como aparece en el navegador -->
+  <title>Cherry Play | Inicio</title>
 
- <!-- Enlace para las apis y tipografias -->
+  <!-- Enlace para las apis y tipografias -->
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Sora:wght@100..800&display=swap" rel="stylesheet">
 
- <!-- Enlace para la hoja de estilo / CSS -->
+  <!-- Enlace para la hoja de estilo / CSS -->
   <link rel="stylesheet" href="css/style.css">
 </head>
 
-
 <!--============================= INICIO DEL BODY ================================-->
 <body>
-    <!-- Encabezado / navegación principal -->
+  <!-- Encabezado / navegación principal -->
   <header class="site-header" id="cherryplay">
     <a class="site-logo" href="#cherryplay" aria-label="Ir al inicio">CHERRY<span>PLAY</span></a>
-
 
     <nav class="main-nav" aria-label="Navegación principal">
       <a class="main-nav__link" href="#cherryplay">Inicio</a>
       <a class="main-nav__link" href="#productos">Productos</a>
       <a class="main-nav__link" href="#contacto">Contacto</a>
     </nav>
-
 
     <!-- Botón del menú para pantallas pequeñas -->
     <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-principal">
@@ -43,7 +41,6 @@
     </button>
   </header>
 
-
   <!-- Menú desplegable móvil. En escritorio se utiliza la navegación superior. -->
   <nav class="mobile-nav" id="menu-principal" aria-label="Menú móvil" hidden>
     <a href="#cherryplay">Inicio</a>
@@ -51,17 +48,43 @@
     <a href="#contacto">Contacto</a>
   </nav>
 
+  <!-- Sección principal -->
+  <!-- hero va a ser un carruserl de imágenes -->
 
+  <main id="inicio-hero">
+    <!-- Inicio de la sección de carrusel -->
+    <section id="productos" class="carousel-section container">
+      <h2>Favoritos de Cherry Play</h2>
 
+      <div class="carousel" id="carousel">
+        <div class="carousel-track" id="carouselTrack">
 
+          <!-- Imagen 1 - carrusel -->
+          <div class="carousel-slide">
+            <img src="img/hero1.png" alt="Cherry Play Gaming Collection">
+            <p class="carousel-caption">LEVEL UP YOUR GAME</p>
+          </div>
+
+          <!-- Imagen 2 - carrusel -->
+          <div class="carousel-slide">
+            <img src="img/hero2.png" alt="Cherry Play Gaming Accessories">
+            <p class="carousel-caption">PLAY YOUR WAY</p>
+          </div>
+
+          <!-- Imagen 3 - carrusel -->
+          <div class="carousel-slide">
+            <img src="img/hero3.png" alt="Cherry Play Gaming Setup">
+            <p class="carousel-caption">YOUR GAMING UNIVERSE</p>
+          </div>
+
+        </div>
+
+        <button class="carousel-btn prev" id="carouselPrev" type="button" aria-label="Anterior">&#10094;</button>
+        <button class="carousel-btn next" id="carouselNext" type="button" aria-label="Siguiente">&#10095;</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
 </body>
-
-
-
-
-
-
-
-
-
 </html>
