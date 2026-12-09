@@ -252,3 +252,136 @@ button {
 .carousel-btn.next {
   right: 12px;
 }
+
+/* FOOTER */
+
+.footer-cherryplay {
+  background: var(--beige);
+  color: var(--texto);
+  padding: 2rem 0 1rem;
+  margin-top: 4rem;
+  font-family: inherit;
+}
+
+
+.footer-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 3rem 0 2rem;
+  gap: 2rem;
+  border-bottom: 1px solid rgba(221, 23, 69, 0.12);
+}
+
+
+.footer-logo img {
+  width: 220px;
+  max-width: 180px;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 0 3px rgba(221, 23, 69, 0.12));
+}
+
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+}
+
+
+.footer-col h4 {
+  font-size: 0.85rem;
+  letter-spacing: 1px;
+  font-weight: 700;
+  color: var(--cereza);
+  margin-bottom: 0.7rem;
+  text-transform: uppercase;
+}
+
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+
+.footer-col li {
+  margin-bottom: 0.3rem;
+}
+
+
+.footer-col a {
+  color: var(--texto);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+
+.footer-col a:hover {
+  color: var(--rosa-fuerte);
+}
+
+
+.footer-social {
+  padding: 1.5rem 0;
+}
+
+
+.social-icons {
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+
+.social-icons a {
+  color: var(--cereza);
+  background: var(--beige);
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+}
+
+
+.social-icons a:hover {
+  border-color: var(--cereza-oscuro);
+  color: var(--blanco);
+  background: var(--rosa-fuerte);
+  transform: scale(1.05);
+}
+
+
+.footer-bottom {
+  border-top: 1px solid rgba(221, 23, 69, 0.12);
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 0.85rem;
+  color: var(--cereza-oscuro);
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-grid {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .footer-links {
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .footer-col h4 {
+    margin-bottom: 0.3rem;
+  }
+}

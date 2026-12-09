@@ -1,5 +1,5 @@
-//======== Nombre: xxxxx=======================//
-//======== Asignatura: xxxxxx =================//
+//======== Nombre: Alison Rivas=======================//
+//======== Asignatura: Programacion =================//
 
 // Este archivo contiene el codigo de Javascript del
 // proyecto Cherry Play, que es un desarrollo web
