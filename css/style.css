@@ -70,7 +70,7 @@ button {
 /* Logo tipográfico editable desde el HTML. */
 
 .site-logo {
-  font-size: 25px;
+  font-size: 22px;
   font-weight: 800;
   letter-spacing: 3px;
   color: var(--cereza-oscuro);
@@ -89,7 +89,7 @@ button {
 
 .main-nav__link {
   color: var(--texto);
-  font-size: 16px;
+  font-size: 14px;
   font-weight: 650;
   letter-spacing: 1.5px;
   text-transform: uppercase;
@@ -251,6 +251,76 @@ button {
 
 .carousel-btn.next {
   right: 12px;
+}
+
+/* Seccion de productos Cherry play */
+
+section { padding: 
+  .7rem 1rem; 
+}
+.section-productoscherryplay { 
+  text-align: center; 
+  max-width: 1800px; 
+  margin-bottom: 0rem; 
+  padding: 1rem 2rem;
+}
+
+.section-productoscherryplay h2 { 
+  font-size: clamp(1.8rem, 4vw, 2.5rem); 
+  margin-top: 0rem; 
+  margin-bottom: 3px;
+  color:var(--cereza-oscuro);
+}
+
+.category-bar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3rem;
+  flex-wrap: wrap;
+  padding: 0.5rem;
+  margin-bottom: 2.5rem;
+  background: var(--beige);
+  border: 1px solid transparent(240, 82, 124, 0.12);
+  border-radius: 0px;
+  box-shadow: 0 10px 28px transparent(240, 82, 124, 0.06);
+}
+
+
+.category-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.25rem;
+  border: none;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--texto);
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 200ms ease, color 200ms ease, transform 200ms ease;
+}
+
+
+.category-pill:hover,
+.category-pill:focus-visible {
+  background: var(--rosa-fuerte);
+  color: var(--blanco);
+  transform: translateY(-2px);
+  outline: none;
+}
+
+
+.category-pill.is-active {
+  background: var(--cereza);
+  color: var(--blanco);
+}
+
+.category-pill.is-active:hover {
+  background: var(--rosa-fuerte);
+  color: var(--blanco);
 }
 
 /* FOOTER */
